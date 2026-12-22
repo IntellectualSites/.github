@@ -24,6 +24,8 @@ We do not accept contributions from autonomous agents or bots, except for those 
  
 You may use AI tools as an aid, as long as you are the one contributing: disclose in the pull request description that you used them, understand and test every change you submit, and answer review questions yourself. If you cannot explain a change, please do not submit it.
  
+The pull request template must be filled out completely and in your own words. We may close pull requests with a missing, empty or incomplete template without review.
+ 
 ### IDE Configuration
  
 If a project has a code style policy, you can find an `.editorconfig` file in the root directory of the project. If you're using IntelliJ, you can install the `EditorConfig` plugin. Writing or reformatting files now follows our standards.
@@ -53,4 +55,3 @@ Compiling is done by invoking the steps `clean` and `build` with the project's b
 Well, quite simple: You add `[ci skip]` to the start of your commit subject.
  
 This case most often applies to changes to files like `README.md`, this very file (`CONTRIBUTING.md`), the `LICENSE.md` file, and so forth.
- 
