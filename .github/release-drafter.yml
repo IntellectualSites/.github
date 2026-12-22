@@ -41,17 +41,19 @@ categories:
         - 'Dependency updates'
         - 'dependencies'
     collapse-after: 15
-exclude-labels:
-  - skip-changelog
-  - invalid
-change-template: '- $TITLE @$AUTHOR (#$NUMBER)'
+  - type: 'pre-exclude'
+    when:
+      labels:
+        - 'skip-changelog'
+        - 'invalid'
+change-template: '- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)'
 change-title-escapes: '\<*_&@'
 template: |
   $CHANGES
 tag-template: $NEXT_PATCH_VERSION
 version-template: $MAJOR.$MINOR.$PATCH
 name-template: $NEXT_PATCH_VERSION
-  
+
 autolabeler:
   - label: 'Bugfix'
     branch:
