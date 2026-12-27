@@ -1,0 +1,14 @@
+name: autolabeler
+# The calling job has to grant the permissions: contents: read, pull-requests: write
+on:
+  workflow_call:
+jobs:
+  auto_label:
+    # Pull requests from forks and Dependabot only get a read-only token.
+    # GitHub blocks pull_request_target in public repositories by default.
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: release-drafter/release-drafter/autolabeler@v8
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,11 @@
+name: draft release
+# The calling job has to grant the permissions: contents: write, pull-requests: read
+on:
+  workflow_call:
+jobs:
+  update_release_draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: release-drafter/release-drafter@v8
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
