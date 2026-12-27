@@ -19,9 +19,7 @@ categories:
       label: 'Enhancement'
   - title: '✅ Chore'
     when:
-      labels:
-        - 'Refactor'
-        - 'chore'
+      label: 'chore'
   - title: '⚙️ Changes for plugin developers'
     when:
       label: 'Developer'
@@ -38,7 +36,6 @@ categories:
     when:
       labels:
         - 'Renovate'
-        - 'Dependency updates'
         - 'dependencies'
     collapse-after: 15
   - type: 'pre-exclude'
