@@ -7,6 +7,8 @@
 - [Useful links](#useful-links)
     - [IDE Configuration](#ide-configuration)
     - [Source code contribution](#source-code-contribution)
+    - [API compatibility](#api-compatibility)
+    - [Review and merge](#review-and-merge)
     - [Run locally](#run-locally)
     - [FAQ](#Frequently-asked-questions)
  
@@ -38,6 +40,19 @@ If a project has a code style policy, you can find an `.editorconfig` file in th
     - Remember to title your pull request properly, as it is used for release notes.
     - Please raise one PR for one issue or enhancement you're working on. The smaller the PR change is, the easier and faster it is to review. We don't mind receiving several minor PRs.
  
+### API compatibility
+
+Other plugins depend on our API, including ones we cannot see. We accept breaking changes when they are needed, but avoid them where possible:
+
+- Don't change the signature or behavior of public methods. Add a new method and deprecate the old one instead.
+- Annotate deprecated methods with `@Deprecated(since = "TODO")`, or `@Deprecated(forRemoval = true, since = "TODO")` if they are going to be removed, and point to the replacement with `@deprecated Use {@link #newMethod}` in the javadocs.
+- Add javadocs with `@since TODO` to new public methods and fields. We replace `TODO` with the version when releasing.
+
+### Review and merge
+
+- Pull requests from outside contributors need one approval from a project developer or maintainer. Maintainers may merge their own changes.
+- We squash pull requests by default, so there is no need to clean up your commit history.
+
 ### Run locally
 To get started, you will need the following software, most of which can be obtained in (most) package managers such as `apt` (Debian / Ubuntu), `homebrew` (macOS / Linux), and more:
 - `git` (package `git` everywhere)
