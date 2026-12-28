@@ -4,9 +4,10 @@ on:
   workflow_call:
 jobs:
   auto_label:
-    # Pull requests from forks and Dependabot only get a read-only token.
-    # GitHub blocks pull_request_target in public repositories by default.
-    if: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]' }}
+    # With pull_request, pull requests from forks only get a read-only token. pull_request_target can label them too,
+    # but has to be allowed for the calling workflow in the Actions policies of the repository.
+    # Never check out or run code of the pull request here. Dependabot always gets a read-only token.
+    if: ${{ github.actor != 'dependabot[bot]' && (github.event_name == 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository) }}
     runs-on: ubuntu-latest
     steps:
       - uses: release-drafter/release-drafter/autolabeler@v8
