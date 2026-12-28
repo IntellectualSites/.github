@@ -10,14 +10,12 @@ This document lists the services, accounts and domains operated by IntellectualS
 ## Accounts
 
 - bStats: https://bstats.org/author/IntellectualSites
-- Crowdin: https://intellectualsites.crowdin.com/
 - CurseForge: https://www.curseforge.com/members/notmyfaulti/projects
 - Docker Hub: https://hub.docker.com/u/intellectualsites
 - E-Mail: *\at\intellectualsites.com
 - GitBook: https://intellectualsites.gitbook.io/
 - GitHub: https://github.com/IntellectualSites/
 - Modrinth: https://modrinth.com/user/IntellectualSites
-- Patreon: https://www.patreon.com/IntellectualSites
 - SpigotMC: https://www.spigotmc.org/members/intellectualsites.79996/
 
 ### Maven Central
