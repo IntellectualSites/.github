@@ -1,49 +1,28 @@
-## Reporting Security Vulnerabilities
+# Security Policy
 
-Please report security vulnerabilities through the "Security" tab on GitHub.
+## Reporting a vulnerability
 
-Therefore, click on the "Security" button:
+**Please do not report vulnerabilities in public issues, pull requests, discussions or on Discord.**
 
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/security/tab-dark.png">
-    <img src="assets/security/tab.png">
-</picture>
+Use GitHub's private vulnerability reporting instead:
 
-Now, click on "Report a vulnerability":
+1. Open the repository of the affected project and select the **Security** tab.
+2. Click **Report a vulnerability**.
+3. Fill in the title and description, leave the remaining fields empty and submit the report. We fill out the rest for you.
 
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/security/report-dark.png">
-    <img src="assets/security/report.png">
-</picture>
+You can also open the form directly for [FastAsyncWorldEdit](https://github.com/IntellectualSites/FastAsyncWorldEdit/security/advisories/new), [PlotSquared](https://github.com/IntellectualSites/PlotSquared/security/advisories/new) and [FastAsyncVoxelSniper](https://github.com/IntellectualSites/fastasyncvoxelsniper/security/advisories/new).
 
-In the form, add a "Title" summing the vulnerability up.
+Only you and the project maintainers can see the report. This gives us time to deliver a fix before the vulnerability becomes well known.
 
-In the "Description" field, provide as much information about the vulnerability, including:
+## What to include
+
 - The output of `/version`
-- The URL of a `/plot debugpaste` or `/fawe debugpaste`, if the vulnerability is within one of our plugins.
-- Steps to replicate the issue
+- Steps to reproduce the issue
 - Error logs and stack traces, if applicable
+- The URL of a `/plot debugpaste` or `/fawe debugpaste`, if one of these plugins is affected
 
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/security/form-dark.png">
-    <img src="assets/security/form.png">
-</picture>
+## What happens next
 
-Leave everything else at the bottom of the page, below the "Description" box, empty. Project maintainers will fill it out for you.
+The project maintainers will look into your report shortly. We may reject reports we cannot address due to limitations of the Minecraft codebase.
 
-To submit the report, click on "Submit report":
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/security/submit-dark.png">
-    <img src="assets/security/submit.png">
-</picture>
-
-The form is configured in such a way that only the reporter and the IntellectualSites project maintainers can see the details.
-By restricting access to this potentially sensitive information, we can work on a fix and deliver it, before a vulnerability becomes well known.
-
-### Issue Handling
-If you have submitted a properly filled out report, the project maintainers will look into your issue shortly.   
-Keep in mind, that we may choose to reject issues, if they are not feasible for us to address, due to limitations of the Minecraft codebase.
-
-### Attribution policy
-We will credit reporters who informed us in private by filling out the form above in security releases published.
+We credit reporters who informed us in private in the published security release.

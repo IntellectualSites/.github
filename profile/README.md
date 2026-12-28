@@ -11,7 +11,6 @@ IntellectualSites is an open source organization developing map editors, world m
 | [FastAsyncWorldEdit](https://github.com/IntellectualSites/FastAsyncWorldEdit) | Blazingly fast world manipulation for artists, builders and everyone else |
 | [PlotSquared](https://github.com/IntellectualSites/PlotSquared) | Plot world creation and management |
 | [FastAsyncVoxelSniper](https://github.com/IntellectualSites/fastasyncvoxelsniper) | VoxelSniper fork for modern Minecraft versions, built on FastAsyncWorldEdit |
-| [ClipboardConnect](https://github.com/IntellectualSites/ClipboardConnect) | Synchronizes WorldEdit clipboards across multiple servers |
 
 ### Add-ons and resources
 
@@ -34,7 +33,7 @@ IntellectualSites is an open source organization developing map editors, world m
 
 ## Links
 
-- **Downloads:** [Modrinth](https://modrinth.com/user/IntellectualSites)
+- **Downloads:** [Modrinth](https://modrinth.com/user/IntellectualSites), or [SpigotMC](https://www.spigotmc.org/resources/77506/) for PlotSquared
 - **Documentation:** [GitBook](https://intellectualsites.gitbook.io/)
 - **Contributing:** [contribution guidelines](https://github.com/IntellectualSites/.github/blob/main/CONTRIBUTING.md)
 - **Security:** [report a vulnerability](https://github.com/IntellectualSites/.github/blob/main/SECURITY.md)
