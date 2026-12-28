@@ -1,7 +1,3 @@
-<p align="center">
-  <img alt="IntellectualSites logo" src="https://raw.githubusercontent.com/IntellectualSites/.github/main/assets/logos/IntellectualSites.png" width="160">
-</p>
-
 # IntellectualSites
 
 IntellectualSites is an open source organization developing map editors, world management plugins and other tools for Minecraft.

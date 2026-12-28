@@ -29,7 +29,6 @@ We publish through the [Central Portal](https://central.sonatype.com/), using th
 ## Domains
 
 - https://intellectualsites.com
-- https://plotsquared.com
 - https://schematic.cloud, including https://api.schematic.cloud
 
 ### Retired domains
@@ -38,6 +37,7 @@ We no longer operate these domains. Do not trust downloads offered there:
 
 - `fastasyncvoxelsniper.com`
 - `fastasyncworldedit.com`
+- `plotsquared.com`
 
 ## Name reservations
 
