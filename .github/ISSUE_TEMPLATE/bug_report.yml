@@ -1,0 +1,36 @@
+name: Bug report
+description: Create a report to help us improve
+labels: [ 'bug' ]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report! For questions and support, use [our Discord server](https://discord.gg/intellectualsites) instead.
+        Do NOT use the public issue tracker to report security vulnerabilities! Follow our [security policy](https://github.com/IntellectualSites/.github/blob/main/SECURITY.md) to report them in private.
+
+  - type: input
+    attributes:
+      label: Version
+      description: Which version or commit are you using?
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is, and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: To Reproduce
+      description: Steps or a code example to reproduce this behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Anything else?
+      description: Relevant logs, screenshots, your environment (such as the Java version), or any other context.

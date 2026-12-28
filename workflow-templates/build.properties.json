@@ -1,8 +1,0 @@
-{
-  "name": "Build a project with Gradle",
-  "description": "This workflow builds all pull requests and pushes.",
-  "iconName": "intellectualsites",
-  "filePatterns": [
-        "^build[.]gradle([.]kts)?$"
-    ]
-}

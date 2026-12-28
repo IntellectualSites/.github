@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an idea for this project
+labels: [ 'enhancement' ]
+
+body:
+  - type: textarea
+    attributes:
+      label: What feature do you want to see added?
+      description: A clear and concise description of your feature request, and the problem it solves.
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Are there any alternatives?
+      description: List any alternatives you might have tried
+
+  - type: textarea
+    attributes:
+      label: Anything else?
+      description: You can provide additional context below.
