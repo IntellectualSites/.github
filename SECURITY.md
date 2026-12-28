@@ -6,9 +6,9 @@
 
 Use GitHub's private vulnerability reporting instead:
 
-1. Open the repository of the affected project and select the **Security** tab.
+1. Open the repository of the affected project and select the **Security and quality** tab. If you don't see it, open the **⋯** menu next to the other tabs.
 2. Click **Report a vulnerability**.
-3. Fill in the title and description, leave the remaining fields empty and submit the report. We fill out the rest for you.
+3. Fill in the form and click **Submit report**. You need a summary, details, a proof of concept and the impact.
 
 You can also open the form directly for [FastAsyncWorldEdit](https://github.com/IntellectualSites/FastAsyncWorldEdit/security/advisories/new), [PlotSquared](https://github.com/IntellectualSites/PlotSquared/security/advisories/new) and [FastAsyncVoxelSniper](https://github.com/IntellectualSites/fastasyncvoxelsniper/security/advisories/new).
 
