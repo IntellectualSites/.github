@@ -17,4 +17,4 @@
 
 In short, the IntellectualSites logos represent only IntellectualSites and should not be used to represent you or your projects, products, or company.
 
-Source files (`.ai`, `.pdf`) and seasonal variants are available in the archived [Assets](https://github.com/IntellectualSites/Assets) repository.
+Seasonal variants are available in [`events`](events).
