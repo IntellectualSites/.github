@@ -4,14 +4,33 @@ IntellectualSites is an open source organization developing map editors, world m
 
 ## Projects
 
+### Plugins
+
 | Project | Description |
 | --- | --- |
 | [FastAsyncWorldEdit](https://github.com/IntellectualSites/FastAsyncWorldEdit) | Blazingly fast world manipulation for artists, builders and everyone else |
 | [PlotSquared](https://github.com/IntellectualSites/PlotSquared) | Plot world creation and management |
 | [FastAsyncVoxelSniper](https://github.com/IntellectualSites/fastasyncvoxelsniper) | VoxelSniper fork for modern Minecraft versions, built on FastAsyncWorldEdit |
-| [Arkitektonika](https://github.com/IntellectualSites/Arkitektonika) | REST repository for NBT data, with [schematic.cloud](https://github.com/IntellectualSites/schematic.cloud) as its frontend |
+| [ClipboardConnect](https://github.com/IntellectualSites/ClipboardConnect) | Synchronizes WorldEdit clipboards across multiple servers |
 
-**PlotSquared add-ons:** [HoloPlots](https://github.com/IntellectualSites/HoloPlots) (holograms), [PlotHider](https://github.com/IntellectualSites/PlotHider) (hide plots from other players) and [Plot2Dynmap](https://github.com/IntellectualSites/Plot2Dynmap) (Dynmap integration)
+### Add-ons and resources
+
+| Project | Description |
+| --- | --- |
+| [HeightMap](https://github.com/IntellectualSites/HeightMap) | Heightmaps for FastAsyncWorldEdit terrain brushes, with a [web page](https://intellectualsites.github.io/HeightMap/) to browse them |
+| [HoloPlots](https://github.com/IntellectualSites/HoloPlots) | Holograms for PlotSquared |
+| [PlotHider](https://github.com/IntellectualSites/PlotHider) | Hides PlotSquared plots from other players |
+| [Plot2Dynmap](https://github.com/IntellectualSites/Plot2Dynmap) | Shows PlotSquared plots on Dynmap |
+
+### Services and libraries
+
+| Project | Description |
+| --- | --- |
+| [Arkitektonika](https://github.com/IntellectualSites/Arkitektonika) | REST repository for NBT data, such as schematics |
+| [schematic.cloud](https://github.com/IntellectualSites/schematic.cloud) | Web frontend for Arkitektonika |
+| [Arkitektonika-Client](https://github.com/IntellectualSites/Arkitektonika-Client) | Java client for the Arkitektonika API |
+| [HTTP4J](https://github.com/IntellectualSites/HTTP4J) | Simple and lightweight Java 8 HTTP client |
+| [Paster](https://github.com/IntellectualSites/Paster) | Creates the debug pastes of our plugins |
 
 ## Links
 
