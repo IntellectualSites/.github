@@ -19,7 +19,7 @@ IntellectualSites is an open source organization developing map editors, world m
 | [HeightMap](https://github.com/IntellectualSites/HeightMap) | Heightmaps for FastAsyncWorldEdit terrain brushes, with a [web page](https://intellectualsites.github.io/HeightMap/) to browse them |
 | [HoloPlots](https://github.com/IntellectualSites/HoloPlots) | Holograms for PlotSquared |
 | [PlotHider](https://github.com/IntellectualSites/PlotHider) | Hides PlotSquared plots from other players |
-| [Plot2Dynmap](https://github.com/IntellectualSites/Plot2Dynmap) | Shows PlotSquared plots on Dynmap |
+| [Plot2Map](https://github.com/IntellectualSites/Plot2Map) | Shows PlotSquared plots on Dynmap and squaremap |
 
 ### Services and libraries
 
