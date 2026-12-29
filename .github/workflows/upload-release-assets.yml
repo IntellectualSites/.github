@@ -48,6 +48,7 @@ jobs:
         with:
           cache-provider: basic
       - name: Clean Build
+        id: build
         run: ./gradlew clean build
       - name: Upload Release Assets
         uses: AButler/upload-release-assets@v4.0.0
@@ -56,6 +57,7 @@ jobs:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           release-tag: ${{ github.event.release.tag_name }}
       - name: Prepare changelog
+        id: changelog
         env:
           BODY: ${{ github.event.release.body }}
           URL: ${{ github.event.release.html_url }}
@@ -81,8 +83,9 @@ jobs:
           MODRINTH_TASKS: ${{ inputs.modrinth-tasks }}
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
       - name: Upload to CurseForge
-        if: ${{ !cancelled() && inputs.curseforge-project-id != '' }}
-        uses: itsmeow/curseforge-upload@v3
+        # Still upload if only Modrinth failed, but never without a successful build and changelog
+        if: ${{ !cancelled() && steps.build.outcome == 'success' && steps.changelog.outcome == 'success' && inputs.curseforge-project-id != '' }}
+        uses: itsmeow/curseforge-upload@6e961856f3e9f5610878270483645a9921187511 # v3.2.3
         with:
           file_path: ${{ inputs.curseforge-file }}
           game_versions: ${{ inputs.curseforge-game-versions }}
